@@ -393,24 +393,24 @@ html[lang="en"] .section__title {
 .menu-btn span {
   position: absolute;
   left: 11px;
+  top: 50%;
   width: 18px;
   height: 1.5px;
+  margin-top: -0.75px;
   background: currentColor;
-  transition: transform 0.35s var(--ease), top 0.35s var(--ease),
-    opacity 0.3s ease;
+  transform-origin: center;
+  transition: transform 0.35s var(--ease), opacity 0.3s ease;
 }
 .menu-btn span:nth-child(1) {
-  top: 16px;
+  transform: translateY(-4px);
 }
 .menu-btn span:nth-child(2) {
-  top: 22px;
+  transform: translateY(4px);
 }
 body.nav-open .menu-btn span:nth-child(1) {
-  top: 19px;
   transform: rotate(45deg);
 }
 body.nav-open .menu-btn span:nth-child(2) {
-  top: 19px;
   transform: rotate(-45deg);
 }
 
