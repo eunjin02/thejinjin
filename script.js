@@ -320,7 +320,18 @@
     });
   }
 
-  applyLang(readStored() || "ko");
+  applyLang(resolveLang());
+
+  function resolveLang() {
+    var fromUrl = null;
+    try {
+      fromUrl = new URLSearchParams(window.location.search).get("lang");
+    } catch (e) {
+      fromUrl = null;
+    }
+    if (fromUrl === "ko" || fromUrl === "en") return fromUrl;
+    return readStored() || "ko";
+  }
 
   /* header state on scroll */
   var header = document.querySelector(".site-header");
