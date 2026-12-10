@@ -193,6 +193,8 @@ html[lang="en"] .section__title {
   font-weight: 600;
   letter-spacing: -0.02em;
   flex: 0 0 auto;
+  position: relative;
+  z-index: 101;
 }
 
 .brand__mark {
@@ -280,6 +282,8 @@ html[lang="en"] .section__title {
   align-items: center;
   gap: 14px;
   margin-left: auto;
+  position: relative;
+  z-index: 101;
 }
 .site-nav + .header__actions {
   margin-left: 0;
