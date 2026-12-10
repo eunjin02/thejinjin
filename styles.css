@@ -218,8 +218,20 @@ html[lang="en"] .section__title {
 }
 
 .brand__name {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
   font-size: 1.02rem;
   letter-spacing: -0.03em;
+}
+.brand__latin {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.98rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--terra);
+  opacity: 0.9;
 }
 .brand__dot {
   color: var(--terra);
@@ -1115,7 +1127,7 @@ html[lang="en"] .contact__title {
 }
 
 @media (max-width: 420px) {
-  .brand__name {
+  .brand__latin {
     display: none;
   }
   .hero__title {
