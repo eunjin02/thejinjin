@@ -16,6 +16,9 @@
       "nav.contact": "문의",
       "nav.cta": "프로젝트 문의",
 
+      "marquee.items":
+        "AX 컨설팅|업무 자동화|AI 에이전트|전시 · 컨벤션|B2B 매칭|브랜드 디자인|디지털 마케팅|한국 ↔ 스페인",
+
       "hero.eyebrow": "Global Business & AI Transformation Studio",
       "hero.line1": "국경을 넘는 사업,",
       "hero.line2": "경계를 허무는 <em>AI</em>.",
@@ -123,6 +126,9 @@
       "nav.about": "About",
       "nav.contact": "Contact",
       "nav.cta": "Start a project",
+
+      "marquee.items":
+        "AX consulting|Workflow automation|AI agents|Exhibitions & events|B2B matching|Brand design|Digital marketing|Korea ↔ Spain",
 
       "hero.eyebrow": "Global Business & AI Transformation Studio",
       "hero.line1": "Business across borders,",
@@ -261,8 +267,17 @@
       if (dict[hkey] !== undefined) nodes[i].innerHTML = dict[hkey];
     }
 
-    document.documentElement.setAttribute("lang", lang);
-    document.title = dict["meta.title"];
+    var track = document.querySelector("[data-i18n-marquee]");
+    if (track && dict["marquee.items"]) {
+      var parts = dict["marquee.items"].split("|");
+      var chunk = "";
+      for (i = 0; i < parts.length; i++) {
+        chunk += "<span>" + parts[i] + "</span><i>·</i>";
+      }
+      track.innerHTML = chunk + chunk;
+    }
+
+    document.documentElement.setAttribute("lang", lang);    document.title = dict["meta.title"];
     setMeta("description", dict["meta.desc"], 'meta[name');
     setMeta("og:title", dict["meta.title"], 'meta[property');
     setMeta("og:description", dict["meta.desc"], 'meta[property');

@@ -52,6 +52,8 @@ body {
   line-height: 1.65;
   font-weight: 400;
   letter-spacing: -0.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -1056,6 +1058,15 @@ html[lang="en"] .contact__title {
 @media (max-width: 700px) {
   body {
     font-size: 16px;
+  }
+  .eyebrow {
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+    gap: 9px;
+    margin-bottom: 16px;
+  }
+  .eyebrow::before {
+    width: 18px;
   }
   .cards {
     grid-template-columns: 1fr;
