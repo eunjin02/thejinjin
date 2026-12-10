@@ -147,6 +147,7 @@ html[lang="en"] .section__title {
 
 .site-header {
   --hfg: var(--paper);
+  --hbg: var(--ink);
   --hline: rgba(246, 243, 236, 0.26);
   position: fixed;
   inset: 0 0 auto;
@@ -164,6 +165,7 @@ html[lang="en"] .section__title {
 
 .site-header.is-scrolled {
   --hfg: var(--ink);
+  --hbg: var(--paper);
   --hline: rgba(12, 15, 19, 0.16);
   height: 66px;
   background: rgba(246, 243, 236, 0.86);
@@ -174,6 +176,7 @@ html[lang="en"] .section__title {
 
 .site-header.nav-open {
   --hfg: var(--paper);
+  --hbg: var(--ink);
   --hline: rgba(246, 243, 236, 0.26);
   background: var(--ink);
   border-bottom-color: transparent;
@@ -197,7 +200,7 @@ html[lang="en"] .section__title {
   height: 34px;
   border-radius: 10px;
   background: var(--hfg);
-  color: var(--ink);
+  color: var(--hbg);
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0;
@@ -293,7 +296,7 @@ html[lang="en"] .section__title {
 }
 .lang__btn.is-active {
   background: var(--hfg);
-  color: var(--ink);
+  color: var(--hbg);
   opacity: 1;
 }
 
@@ -334,9 +337,21 @@ html[lang="en"] .section__title {
   border-color: rgba(246, 243, 236, 0.7);
   transform: translateY(-2px);
 }
+
+/* solid button on dark surfaces */
+.hero .btn--solid,
+.section--ink .btn--solid {
+  background: var(--paper);
+  color: var(--ink);
+}
+.hero .btn--solid:hover,
+.section--ink .btn--solid:hover {
+  background: var(--terra);
+  color: var(--paper);
+}
 .header__cta {
   background: var(--hfg);
-  color: var(--ink);
+  color: var(--hbg);
   transition: background 0.45s var(--ease), color 0.45s var(--ease),
     transform 0.35s var(--ease);
 }
@@ -763,7 +778,7 @@ html[lang="en"] .hero__title {
 }
 
 .about__list {
-  margin: clamp(8px, 3vw, 24px) 0 0;
+  margin: clamp(28px, 4vw, 52px) 0 0;
   padding: 0;
   list-style: none;
 }
