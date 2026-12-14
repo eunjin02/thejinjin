@@ -3,7 +3,7 @@
 글로벌 비즈니스 & AI 전환(AX) 스튜디오 **진진**의 공식 웹사이트입니다.
 
 - 웹사이트: <https://thejinjin.com> (연결 전: <https://eunjin02.github.io/thejinjin/>)
-- 문의: <ehflrns@gmail.com>
+- 문의: <info@thejinjin.com>
 
 ## 구성
 

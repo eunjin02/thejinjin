@@ -305,7 +305,7 @@
           : "Project enquiry — jinjin";
       mail.setAttribute(
         "href",
-        "mailto:ehflrns@gmail.com?subject=" + encodeURIComponent(subject)
+        "mailto:info@thejinjin.com?subject=" + encodeURIComponent(subject)
       );
     }
 
